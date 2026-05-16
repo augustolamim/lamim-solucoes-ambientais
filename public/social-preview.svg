@@ -1,0 +1,13 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F4EFE5"/>
+  <circle cx="182" cy="104" r="220" fill="#9CC7B6" fill-opacity="0.34"/>
+  <circle cx="1088" cy="130" r="230" fill="#D4A359" fill-opacity="0.28"/>
+  <path d="M64 430C175.333 340.667 295.333 296 424 296C550 296 656 323.333 742 378C809.333 420.667 895.333 442 1000 442C1061.33 442 1117.33 433.667 1168 417" stroke="#1E5A57" stroke-width="8" stroke-linecap="round"/>
+  <path d="M64 348C158.667 272 270.333 234 399 234C519 234 625 259.333 717 310C796.333 353.333 895.667 375 1015 375C1078.33 375 1129.33 367.667 1168 353" stroke="#1E5A57" stroke-width="8" stroke-linecap="round" opacity="0.72"/>
+  <path d="M64 267C152.667 199.667 259.333 166 384 166C498 166 598.333 189.667 685 237C777.667 287.667 894 312 1034 312C1087.33 312 1131.67 306.667 1167 296" stroke="#1E5A57" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+  <path d="M104 548L208 130H262L159 548H104Z" fill="#1E5A57"/>
+  <text x="320" y="246" fill="#1E5A57" font-family="Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="8">LAMIM SOLUÇÕES AMBIENTAIS</text>
+  <text x="320" y="338" fill="#19383A" font-family="Arial, sans-serif" font-size="82" font-weight="700">Território, licença</text>
+  <text x="320" y="426" fill="#19383A" font-family="Arial, sans-serif" font-size="82" font-weight="700">e decisão bem orientada</text>
+  <text x="320" y="500" fill="#4A6666" font-family="Arial, sans-serif" font-size="30">Landing page institucional em português para consultoria ambiental e inteligência territorial.</text>
+</svg>
