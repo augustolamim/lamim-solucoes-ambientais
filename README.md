@@ -27,11 +27,14 @@ After the repository is pushed to GitHub:
 2. Go to `Pages`.
 3. Ensure the source is `GitHub Actions`.
 
+The default project site URL for this repository is:
+
+`https://augustolamim.github.io/lamim-solucoes-ambientais/`
+
 ## Before go-live
 
-The site currently contains production-facing metadata for `https://www.lamimsolucoesambientais.com.br/`. If the final public URL changes, update these files before publishing:
+The site metadata is configured for the default GitHub Pages project URL. If the final public URL changes, update these files before publishing:
 
 - `index.html`
 - `public/robots.txt`
 - `public/sitemap.xml`
-- `src/App.tsx`
